@@ -4,8 +4,8 @@
 - Mã sinh viên – Lớp:2071020144  – CNTT20_02
 - Ngày thực hiện: 25/11/2026
 - Link repository:https://github.com/nvnguyen190308-cmd/K20_bai-tap-lon-tk-web_CNTT20_02
-- URL website: _(dán URL GitHub Pages sau khi deploy)_
-- Tình huống: [x] Website của tôi (PawCare DNU – Dịch vụ Chăm sóc Động vật)
+- URL website: https://nvnguyen190308-cmd.github.io/K20_bai-tap-lon-tk-web_CNTT20_02/
+- Tình huống: [x] Website của tôi (VNGUYEN  – Dịch vụ Chăm sóc Động vật)
 
 ---
 
@@ -24,11 +24,11 @@
 - **Nguồn**: [x] Công cụ AI: Gemini / Trợ lý AI hỗ trợ lập trình & tài liệu
 - **Câu hỏi/prompt tôi đã gửi**:
 
-  > "làm báo cáo bài tập lớn A3 và mã nguồn website tĩnh HTML5/CSS3 cho chủ đề Dịch vụ Chăm sóc Động vật (PawCare DNU) theo đúng mẫu FIT4014 và ghi nhận phần AI log"
+  > "làm báo cáo bài tập lớn A3 và mã nguồn website tĩnh HTML5/CSS3 cho chủ đề Dịch vụ Chăm sóc Động vật (VNGUYEN ) theo đúng mẫu FIT4014 và ghi nhận phần AI log"
 
 - **Thông tin bổ sung tôi cung cấp** (khi rà soát và hoàn thiện):
   - Thông tin SV: Phạm Quốc Bảo, CNTT20_02
-  - Tên dự án: PawCare DNU – Website Dịch vụ Chăm sóc Động vật (khám sức khỏe định kỳ, tiêm phòng – tẩy ký sinh trùng, spa/grooming, lưu trú chăm sóc & đặt lịch)
+  - Tên dự án: VNGUYEN  – Website  ịch vụ Chăm sóc Động vật (khám sức khỏe định kỳ, tiêm phòng – tẩy ký sinh trùng, spa/grooming, lưu trú chăm sóc & đặt lịch)
   - Cấu trúc dự án: `index.html`, `chi-tiet-dich-vu.html`, `css/style.css`, `images/*.svg`, `README.md`, `AI_LOG.md` và báo cáo A3
   - Định hướng giao diện: Bố cục phân tầng rõ ràng, tông xanh ngọc/xanh navy kết hợp cam ấm, HTML5 ngữ nghĩa + CSS3 thuần, đáp ứng rubric A3 (`A3.TC1a` – `A3.TC7`)
 
